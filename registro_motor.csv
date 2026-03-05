@@ -1,0 +1,8 @@
+timestamp,temp,vibr,status,message
+2026-02-09 16:21:33,66.48,7.34,NORMAL,Normal
+2026-02-09 16:21:38,67.30,7.51,NORMAL,Normal
+2026-02-09 16:21:43,75.51,7.88,NORMAL,Normal
+2026-02-09 16:21:48,79.10,9.91,ALERTA,ALERTA: Fatiga detectada. Reduciendo carga.
+2026-02-09 16:21:53,87.58,7.37,NORMAL,Normal
+2026-02-09 16:21:58,90.06,5.18,ALERTA,ALERTA: Fatiga detectada. Reduciendo carga.
+2026-02-09 16:22:03,73.91,3.72,NORMAL,Normal

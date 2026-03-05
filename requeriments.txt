@@ -1,0 +1,7 @@
+## Libraries
+
+-- Tkinker
+-- CSV
+-- Datetime
+-- TTk, Messagebox
+-- Enviroment
